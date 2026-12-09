@@ -308,7 +308,7 @@ button.icon-only{flex:none; width:36px; height:36px; padding:0; border-radius:10
 .spec-row .k{color:var(--muted);} /* the row's label (left side), muted */
 .spec-row .v{font-weight:700; font-family:ui-monospace,Consolas,monospace;} /* the row's value (right side), bold monospace */
 
-footer{text-align:center; color:var(--muted-2); font-size:11px; margin-top:20px; letter-spacing:.3px;} /* the page footer ("Astro Point 2026"): small, centered, dim */
+footer{text-align:center; color:var(--muted-2); font-size:11px; margin-top:20px; letter-spacing:.3px;} /* the page footer ("Smart Attendance"): small, centered, dim */
 
 /* ---------- RTL / small screens ---------- */
 @media (max-width:420px){ /* on very narrow phone screens */
@@ -461,7 +461,7 @@ footer{text-align:center; color:var(--muted-2); font-size:11px; margin-top:20px;
     <div class="card reveal d4">
       <h2><span class="badge"><svg class="ic"><use href="#ic-wifi"></use></svg></span>Network &amp; Device</h2>
       <div class="spec-row"><span class="k">Network name (SSID)</span><span class="v" id="netSsid">&ndash;&ndash;</span></div>
-      <div class="spec-row"><span class="k">Password</span><span class="v">Astro123</span></div>
+      <div class="spec-row"><span class="k">Password</span><span class="v">Smart123</span></div>
       <div class="spec-row"><span class="k">Dashboard address</span><span class="v" id="netIp">&ndash;&ndash;</span></div>
       <div class="spec-row"><span class="k">Device uptime</span><span class="v" id="netUptime">&ndash;&ndash;</span></div>
       <div class="spec-row"><span class="k">Clock status</span><span class="v" id="netClock">&ndash;&ndash;</span></div>
@@ -579,7 +579,7 @@ footer{text-align:center; color:var(--muted-2); font-size:11px; margin-top:20px;
     </div>
   </div>
 
-  <footer>Astro Point 2026</footer>
+  <footer>Smart Attendance</footer>
 </div>
 
 <!-- ============================= CONFIRM MODAL ============================= -->
