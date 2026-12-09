@@ -71,7 +71,7 @@ boot.
 2. Open `SmartAttendanceSystem.ino` in the Arduino IDE, select your ESP32 board, port
    and the large-flash partition scheme, then upload.
 3. On a phone or laptop, connect to the Wi-Fi network **"Smart Attendance"**, password
-   **`Astro123`**.
+   **`Smart123`**.
 4. Open a browser to **http://192.168.4.1**.
 5. Go to **Settings → Add Student**, press **Scan New Card**, and tap a student's card
    — fill in their name, phone and academic group, and save.
