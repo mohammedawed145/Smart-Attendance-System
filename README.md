@@ -141,4 +141,3 @@ Five tabs, everything served directly from the ESP32 — no internet required:
 - **Individual** — look up one student by name or card ID and see their complete
   personal history (check-ins, check-outs, and any rejected attempts).
 
-## Astro Point 2026
